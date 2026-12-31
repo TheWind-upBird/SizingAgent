@@ -1,0 +1,58 @@
+{
+  "name": "ring_oscillator_3stage",
+  "description": "3-stage CMOS ring oscillator",
+  "difficulty": "medium",
+  "vdd": 1.8,
+  "parameters": [
+    {
+      "name": "Wp",
+      "min": 4.2e-07,
+      "max": 5e-05,
+      "default": 2e-06
+    },
+    {
+      "name": "Lp",
+      "min": 1.5e-07,
+      "max": 5e-06,
+      "default": 5e-07
+    },
+    {
+      "name": "Wn",
+      "min": 4.2e-07,
+      "max": 5e-05,
+      "default": 1e-06
+    },
+    {
+      "name": "Ln",
+      "min": 1.5e-07,
+      "max": 5e-06,
+      "default": 5e-07
+    }
+  ],
+  "specs": [
+    {
+      "name": "freq_GHz",
+      "target": 1.0,
+      "direction": "maximize",
+      "description": "Oscillation frequency (GHz)"
+    },
+    {
+      "name": "power_uW",
+      "target": 500.0,
+      "direction": "minimize",
+      "description": "Average power (uW)"
+    }
+  ],
+  "measurements": [
+    {
+      "ngspice_var": "freq_ghz",
+      "spec_name": "freq_GHz",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "power_uw",
+      "spec_name": "power_uW",
+      "scale": 1.0
+    }
+  ]
+}

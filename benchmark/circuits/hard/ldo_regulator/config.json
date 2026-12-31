@@ -1,0 +1,129 @@
+{
+  "name": "ldo_regulator",
+  "description": "LDO with fixed 1.5 V output, 10 kohm load and 1.8 V nominal supply. Quiescent control power excludes load current; total input power is reported separately. Dropout is measured at 1% output loss during a descending supply sweep.",
+  "measurement_protocol": "ldo_fixed_output_v2_20260924",
+  "difficulty": "hard",
+  "vdd": 1.8,
+  "parameters": [
+    {
+      "name": "W1",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 1e-05
+    },
+    {
+      "name": "L1",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 1e-06
+    },
+    {
+      "name": "W3",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 1e-05
+    },
+    {
+      "name": "L3",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 1e-06
+    },
+    {
+      "name": "W5",
+      "min": 4.2e-07,
+      "max": 0.0001,
+      "default": 1e-05
+    },
+    {
+      "name": "L5",
+      "min": 1.5e-07,
+      "max": 1e-05,
+      "default": 2e-06
+    },
+    {
+      "name": "Wpass",
+      "min": 1e-06,
+      "max": 0.0005,
+      "default": 0.0001
+    },
+    {
+      "name": "Lpass",
+      "min": 1.5e-07,
+      "max": 5e-06,
+      "default": 5e-07
+    },
+    {
+      "name": "R1",
+      "min": 1000,
+      "max": 100000,
+      "default": 10000
+    },
+    {
+      "name": "R2",
+      "min": 1000,
+      "max": 100000,
+      "default": 20000
+    },
+    {
+      "name": "Ibias",
+      "min": 1e-06,
+      "max": 0.0001,
+      "default": 2e-05
+    }
+  ],
+  "specs": [
+    {
+      "name": "accuracy_pct",
+      "target": 5.0,
+      "direction": "minimize"
+    },
+    {
+      "name": "dropout_mv",
+      "target": 300.0,
+      "direction": "minimize"
+    },
+    {
+      "name": "psrr_dB",
+      "target": 30.0,
+      "direction": "maximize"
+    },
+    {
+      "name": "quiescent_power_uW",
+      "target": 100.0,
+      "direction": "minimize"
+    }
+  ],
+  "measurements": [
+    {
+      "ngspice_var": "accuracy_pct",
+      "spec_name": "accuracy_pct",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "dropout_mv",
+      "spec_name": "dropout_mv",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "psrr_db_abs",
+      "spec_name": "psrr_dB",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "power_uw",
+      "spec_name": "power_uW",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "quiescent_power_uw",
+      "spec_name": "quiescent_power_uW",
+      "scale": 1.0
+    },
+    {
+      "ngspice_var": "vout_dc",
+      "spec_name": "output_voltage_V",
+      "scale": 1.0
+    }
+  ]
+}

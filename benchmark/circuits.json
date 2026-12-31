@@ -1,0 +1,281 @@
+[
+  {
+    "name": "current_mirror",
+    "level": "easy",
+    "parameters": 5,
+    "specs": [
+      "mirror_error_pct",
+      "Vout_min",
+      "Rout_kOhm"
+    ]
+  },
+  {
+    "name": "common_source_amp",
+    "level": "easy",
+    "parameters": 4,
+    "specs": [
+      "gain_dB",
+      "BW_MHz",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "differential_pair",
+    "level": "easy",
+    "parameters": 4,
+    "specs": [
+      "gain_dB",
+      "BW_MHz",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "cascode_current_mirror",
+    "level": "easy",
+    "parameters": 9,
+    "specs": [
+      "mirror_error_pct",
+      "Rout_kOhm",
+      "Vout_min"
+    ]
+  },
+  {
+    "name": "diode_load_amp",
+    "level": "easy",
+    "parameters": 5,
+    "specs": [
+      "gain_dB",
+      "BW_MHz",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "wilson_current_mirror",
+    "level": "easy",
+    "parameters": 5,
+    "specs": [
+      "mirror_error_pct",
+      "rout_kohm",
+      "vout_min"
+    ]
+  },
+  {
+    "name": "common_gate_amp",
+    "level": "easy",
+    "parameters": 4,
+    "specs": [
+      "gain_dB",
+      "BW_MHz",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "pmos_current_mirror",
+    "level": "easy",
+    "parameters": 5,
+    "specs": [
+      "mirror_error_pct",
+      "Vout_max",
+      "Rout_kOhm"
+    ]
+  },
+  {
+    "name": "inverter_amp",
+    "level": "easy",
+    "parameters": 5,
+    "specs": [
+      "gain_dB",
+      "BW_MHz",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "five_transistor_ota",
+    "level": "medium",
+    "parameters": 7,
+    "specs": [
+      "gain_dB",
+      "GBW_MHz",
+      "phase_margin_deg",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "two_stage_miller_ota",
+    "level": "medium",
+    "parameters": 13,
+    "specs": [
+      "gain_dB",
+      "GBW_MHz",
+      "phase_margin_deg",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "telescopic_ota",
+    "level": "medium",
+    "parameters": 11,
+    "specs": [
+      "gain_dB",
+      "GBW_MHz",
+      "phase_margin_deg",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "pmos_ota",
+    "level": "medium",
+    "parameters": 7,
+    "specs": [
+      "gain_dB",
+      "GBW_MHz",
+      "phase_margin_deg",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "source_follower",
+    "level": "medium",
+    "parameters": 5,
+    "specs": [
+      "gain_db",
+      "bw_mhz",
+      "power_uw"
+    ]
+  },
+  {
+    "name": "ring_oscillator_3stage",
+    "level": "medium",
+    "parameters": 4,
+    "specs": [
+      "freq_GHz",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "cascode_cs_amp",
+    "level": "medium",
+    "parameters": 7,
+    "specs": [
+      "gain_dB",
+      "BW_MHz",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "folded_cascode_ota",
+    "level": "hard",
+    "parameters": 9,
+    "specs": [
+      "gain_dB",
+      "GBW_MHz",
+      "phase_margin_deg",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "ldo_regulator",
+    "level": "hard",
+    "parameters": 11,
+    "specs": [
+      "accuracy_pct",
+      "dropout_mv",
+      "psrr_dB",
+      "quiescent_power_uW"
+    ]
+  },
+  {
+    "name": "three_stage_ota",
+    "level": "hard",
+    "parameters": 17,
+    "specs": [
+      "gain_dB",
+      "GBW_MHz",
+      "phase_margin_deg",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "telescopic_cs_amp",
+    "level": "hard",
+    "parameters": 12,
+    "specs": [
+      "gain_dB",
+      "BW_MHz",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "active_load_cs_amp",
+    "level": "easy",
+    "parameters": 6,
+    "specs": [
+      "gain_dB",
+      "BW_MHz",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "source_degen_cs_amp",
+    "level": "easy",
+    "parameters": 5,
+    "specs": [
+      "gain_dB",
+      "BW_MHz",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "symmetric_ota",
+    "level": "medium",
+    "parameters": 9,
+    "specs": [
+      "gain_dB",
+      "GBW_MHz",
+      "phase_margin_deg",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "pmos_cascode_amp",
+    "level": "medium",
+    "parameters": 7,
+    "specs": [
+      "gain_dB",
+      "BW_MHz",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "pmos_input_two_stage_ota",
+    "level": "medium",
+    "parameters": 13,
+    "specs": [
+      "gain_dB",
+      "GBW_MHz",
+      "phase_margin_deg",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "regulated_cascode_cs_amp",
+    "level": "medium",
+    "parameters": 11,
+    "specs": [
+      "gain_dB",
+      "BW_MHz",
+      "power_uW"
+    ]
+  },
+  {
+    "name": "folded_cascode_pmos_input",
+    "level": "medium",
+    "parameters": 9,
+    "specs": [
+      "gain_dB",
+      "GBW_MHz",
+      "phase_margin_deg",
+      "power_uW"
+    ]
+  }
+]

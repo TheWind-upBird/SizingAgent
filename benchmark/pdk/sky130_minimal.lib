@@ -1,0 +1,8 @@
+* SKY130 1.8 V
+
+.lib tt
+
+.include "sky130_fd_pr/cells/nfet_01v8/sky130_fd_pr__nfet_01v8__tt.pm3.fixed.spice"
+.include "sky130_fd_pr/cells/pfet_01v8/sky130_fd_pr__pfet_01v8__tt.pm3.fixed.spice"
+
+.endl tt
